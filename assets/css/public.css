@@ -1,0 +1,17 @@
+.asp-upr-redemption-box,
+.asp-upr-cashback-banner,
+.asp-upr-points-history {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin: 1rem 0;
+	padding: 1rem;
+}
+
+.asp-upr-redemption-box input {
+	max-width: 140px;
+}
+
+.asp-upr-redemption-result {
+	display: inline-block;
+	margin-left: .5rem;
+}
